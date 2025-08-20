@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Zero.css">
+    <title>Oscar_Finding_His_Banana</title>
+</head>
+<body>
+    <h1>Oscar Finding His Banana</h1>
+    <hr>
+    <p> In this story, the protagonist was Oscar, a kind hearted monkey, who loves to eat bananas. But on one unfortunate day, he was unlucky enough to find no bananas had left for him. With a spark of curiosity had sprinkled on him. He asked his friend, Kelly, to solve these issues, but to no avail. Then he began his journey to find his missing banana!</p>
+    <div id="Container">
+    </div>
+
+    <script>
+        const totalPages = 110;
+        const conatiner = document.getElementById('Container');
+        for(let i = 1; i <= totalPages; i++){
+            const img = document.createElement('img');
+            img.src = `Oscar/Page (${i}).jpg`
+            img.alt = `Page (${i})`;
+            img.loading = `lazy`;
+            conatiner.appendChild(img);
+        }
+    </script>
+</body>
+</html>

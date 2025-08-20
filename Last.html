@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Zero.css">
+    <title>Last Stand until dawn</title>
+</head>
+<body>
+    <h1>LAST STAND UNTIL DAWN</h1>
+    <hr>
+    <p>A story where 3 teenagers decided to enter a haunted abandoned house due to the lack of resources. They started to enter their new environment, but to encounter a pink dinosaur, breaking inside their new home. One unfortunate day, the whole ground floor of the house broke, causes them to fall down and encounter another beast, which was the Creator himself.... (While this was the idea for the new coming stories, it was quickly erased due to the inability to be consistent with the work)</p>
+    <div id="Manga3">
+
+    </div>
+    <script>
+        const totalPages = 28;
+        const conatiner = document.getElementById('Manga3');
+        for(let i = 1; i <= totalPages; i++){
+            const img = document.createElement('img');
+            img.src = `LastStandDawn/page (${i}).jpg`
+            img.alt = `Page (${i})`;
+            img.loading = `lazy`;
+            img.onerror = () => img.remove();
+            conatiner.appendChild(img);
+        }
+    </script>
+    <h2>THE END</h2>
+</body>
+</html>

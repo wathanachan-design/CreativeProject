@@ -1,0 +1,119 @@
+body{
+    background-color: black;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}    
+
+#H1{
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+     text-shadow: 0px 0px 5px yellow;
+     box-shadow: 5px 5px 5px black;
+}
+
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-weight: bolder;
+    
+}
+#img1{
+    height: auto;
+}
+.covers{
+    background: linear-gradient(grey black);
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: mandatory;
+    border-radius: 2em;
+    
+}
+#pa1{
+    background-color: aliceblue;
+    font-style: italic;
+    color: black;
+}
+.Mya{
+    text-align: center;
+    font-size: 30px;
+    border-radius: 50px;
+}
+a:hover{
+    color: red;
+}
+.AA{
+    text-align: center;
+    border-radius: 1em;
+    background: linear-gradient(black, grey)
+}
+button{
+    background-color: yellow;
+    font-family: sans-serif;
+    animation-duration: 2s;
+    animation-name: Mya;
+     transition: background-color 3s linear;
+}
+#B1{
+    transition: background-color 3s linear;
+    background-color: yellow;
+}
+#B1:hover{
+    background-color: red;
+}
+@keyframes Mya{
+    0%{
+        transform: scale(0.1);
+    }
+    60%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+button:hover{
+    background-color: red;
+}
+
+button{
+    display: block;
+    margin: auto;
+}
+.Oscar{
+    text-align: center;
+    border-radius: 2em;
+}
+.LastStand{
+     background: linear-gradient(black,grey);
+    text-align: center;
+    border-radius: 2em;
+   
+}
+.Scp{
+    text-align: center;
+    border-radius: 2em;
+    background: linear-gradient(grey, black);
+}
+button{
+    border-radius: 1em;
+    font-size: 1.5em;
+}
+.Oscar{
+    border-radius: 2em;
+    background: linear-gradient(black,grey);
+}
+form{
+    background: linear-gradient(black,grey);
+    text-align: center;
+    max-width: 350px;
+    margin:auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 10px 15px white;
+}
+video{
+    max-width: 350px;
+}

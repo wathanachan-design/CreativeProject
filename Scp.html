@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCP ONESHOT</title>
+    <link rel="stylesheet" href="Zero.css">
+</head>
+<body>
+    <h1>SCP ONE SHOT</h1>
+    <hr>
+    <p>A young researcher who goes by the name Oudom, had found himself trapped inside a facility with many intruders and had met up with his friend, Pater, and their mission together was to escape this place for good.</p>
+    <div id="contan">
+
+    </div>
+
+    <script>
+        const totalpage = 36;
+        const contain = document.getElementById('contan');
+        for(i = 1; i <= totalpage; i ++){
+            const img = document.createElement('img');
+            img.src = `Scp foundation/Page (${i}).jpg`
+            img.alt = `Page (${i})`;
+            img.loading = `lazy`;
+            contain.appendChild(img);
+        }
+    </script>
+</body>
+</html>
